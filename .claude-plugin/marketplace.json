@@ -1,0 +1,78 @@
+{
+  "name": "sungjin-core",
+  "owner": {
+    "name": "sungjin"
+  },
+  "plugins": [
+    {
+      "name": "build-check",
+      "source": { "source": "local", "path": "skills/build-check" },
+      "description": "Build check skill"
+    },
+    {
+      "name": "explaining-code",
+      "source": { "source": "local", "path": "skills/explaining-code" },
+      "description": "Code explanation skill"
+    },
+    {
+      "name": "friendly-update-notes",
+      "source": { "source": "local", "path": "skills/friendly-update-notes" },
+      "description": "Friendly update notes generation"
+    },
+    {
+      "name": "generate-skill",
+      "source": { "source": "local", "path": "skills/generate-skill" },
+      "description": "Generate new Claude Code skills"
+    },
+    {
+      "name": "notebooklm",
+      "source": { "source": "local", "path": "skills/notebooklm" },
+      "description": "Query Google NotebookLM notebooks from Claude Code"
+    },
+    {
+      "name": "skill-unfolder",
+      "source": { "source": "local", "path": "skills/skill-unfolder" },
+      "description": "Unfold and analyze skills"
+    },
+    {
+      "name": "spec",
+      "source": { "source": "local", "path": "skills/spec" },
+      "description": "Spec writing and management"
+    },
+    {
+      "name": "spec-team-review",
+      "source": { "source": "local", "path": "skills/spec-team-review" },
+      "description": "Team review for specs"
+    },
+    {
+      "name": "spec-verify",
+      "source": { "source": "local", "path": "skills/spec-verify" },
+      "description": "Verify specs"
+    },
+    {
+      "name": "spec-workspace",
+      "source": { "source": "local", "path": "skills/spec-workspace" },
+      "description": "Spec workspace management"
+    },
+    {
+      "name": "spec-writer",
+      "source": { "source": "local", "path": "skills/spec-writer" },
+      "description": "Write specs"
+    },
+    {
+      "name": "todo-workspace",
+      "source": { "source": "local", "path": "skills/todo-workspace" },
+      "description": "Todo workspace management"
+    },
+    {
+      "name": "tst-competitor-analysis",
+      "source": { "source": "local", "path": "skills/tst-competitor-analysis" },
+      "description": "Competitor analysis"
+    },
+    {
+      "name": "weekly-review",
+      "source": { "source": "local", "path": "skills/weekly-review" },
+      "description": "Weekly review skill for Obsidian vault"
+    }
+  ]
+}

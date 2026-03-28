@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "better-ask-question": {
+      "type": "stdio",
+      "command": "node",
+      "args": [
+        "./mcp/better-ask-question/dist/index.js"
+      ]
+    }
+  }
+}

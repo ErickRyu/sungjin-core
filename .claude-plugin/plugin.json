@@ -1,0 +1,9 @@
+{
+  "name": "sungjin-core",
+  "description": "Core development skills, expert panel command, team configs, and vault organization scripts",
+  "version": "0.0.1",
+  "author": {
+    "name": "sungjin"
+  },
+  "keywords": ["skills", "spec", "expert-panel", "teams", "vault-organize"]
+}

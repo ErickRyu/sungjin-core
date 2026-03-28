@@ -1,0 +1,19 @@
+{
+  "name": "toss-payment",
+  "description": "Toss in-app payment integration for ZonyeDetector",
+  "createdAt": 1772714265218,
+  "leadAgentId": "team-lead@toss-payment",
+  "leadSessionId": "a1be86da-1cf0-415d-a24d-4fa3eadae0c0",
+  "members": [
+    {
+      "agentId": "team-lead@toss-payment",
+      "name": "team-lead",
+      "agentType": "team-lead",
+      "model": "claude-opus-4-6",
+      "joinedAt": 1772714265218,
+      "tmuxPaneId": "",
+      "cwd": "/Users/sungjin/MyDocument/Playground/ZonyeDetector",
+      "subscriptions": []
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "name": "caret-clone",
+  "description": "Building Caret AI Meeting Assistant Clone - Electron desktop app with real-time transcription, AI summaries, calendar integration",
+  "createdAt": 1770518140032,
+  "leadAgentId": "team-lead@caret-clone",
+  "leadSessionId": "51cf6b30-b9ef-4b81-bfa4-ccd3bc3c8603",
+  "members": [
+    {
+      "agentId": "team-lead@caret-clone",
+      "name": "team-lead",
+      "agentType": "team-lead",
+      "model": "claude-opus-4-6",
+      "joinedAt": 1770518140032,
+      "tmuxPaneId": "",
+      "cwd": "/Users/sungjin/MyDocument/Playground/caret-clone",
+      "subscriptions": []
+    }
+  ]
+}
